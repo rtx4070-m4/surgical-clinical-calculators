@@ -1,0 +1,8 @@
+version: '3'
+services:
+  api:
+    image: tiangolo/uvicorn-gunicorn-fastapi
+    volumes:
+      - ./backend:/app
+    ports:
+      - "8000:80"
